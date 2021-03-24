@@ -49,4 +49,4 @@ There is currently no limit to how large the structure NBT can be. This can lead
 
 ## Additional Info
 
-LittleTiles has introduced a maxAllowedDensity option in config recently. This option defaults to `2048` tiles per block. Little 3D Importer likes to do more than that often. If you cannot place a structure from Importer with message `Only n tiles are allowed in block` (where n defaults to 2048 but can be different) consider increasing this number or import less dense structures (bigger grid). Higher density can eat vast amount CPU power for rendering.
+LittleTiles has introduced a maxAllowedDensity option in config recently. This option defaults to `2048` tiles per block. Little 3D Importer likes to do more than that often. If you cannot place a structure from Importer with message `Only n tiles are allowed in block` (where `n` defaults to 2048 but can be different) consider increasing this number or import less dense structures (bigger grid). Higher density can eat vast amount of CPU power for rendering.
