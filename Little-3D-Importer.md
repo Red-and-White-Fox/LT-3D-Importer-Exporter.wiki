@@ -39,7 +39,7 @@ Using this option enables you to 'paint' the whole model in a single color. When
 
 ## Dedicated servers
 
-This mod works on dedicated servers as well. Both client and server have to have this mod installed to work. All paths (model/texture/mtl) are local the the **client**. If you want to import a model to a dedicated server world, use your local paths and filesystem.
+This mod works on dedicated servers as well. Both client and server have to have this mod installed to work. All paths (model/texture/mtl) are local to the **client**. If you want to import a model to a dedicated server world, use your local paths and filesystem.
 
 <u>**!!IMPORTANT!!**<u>
 
