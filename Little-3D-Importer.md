@@ -12,7 +12,7 @@ Right-clicking on this structure will open a GUI with several options.
 
 The GUI boxes are not colored in-game. All boxes have a tooltip in-game after hovering over them. All options are saved after closing the GUI including the output slot.
 
-- ![Blue](https://via.placeholder.com/50x15/0000ff/000000?text=+) Blue text box represents a **local path to the model file**. The path must not contain quotes when copied from Windows context menu (this will change in the future). It must be a valid path and can contain spaces. I only tested it on Windows yet, if you have any issues on MacOS or Linux based systems, let me know. Both backslash and regular slash work. Example: `C:\Models\Obj\pillar\pillar.obj`
+- ![Blue](https://via.placeholder.com/50x15/0000ff/000000?text=+) Blue text box represents a **local path to the model file**. The path can contain quotes when copied from Windows context menu - Shift + right-click on a .obj file and Copy as path option. It must be a valid path and can contain spaces. I only tested it on Windows yet, if you have any issues on MacOS or Linux based systems, let me know. Both backslash and regular slash work. Example: `C:\Models\Obj\pillar\pillar.obj`
 
 - ![Red](https://via.placeholder.com/50x15/ff0000/000000?text=+) Red button lets you select any available block as a **base block** for the structure. All blocks can be selected even in survival mode. However, you will still need enough materials to build the structure.
 
