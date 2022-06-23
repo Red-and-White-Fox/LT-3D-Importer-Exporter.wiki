@@ -16,7 +16,7 @@ The GUI boxes are not colored in-game. All boxes have a tooltip in-game after ho
 
 - ![Red](https://via.placeholder.com/50x15/ff0000/000000?text=+) Red button lets you select any available block as a **base block** for the structure. All blocks can be selected even in survival mode. However, you will still need enough materials to build the structure.
 
-- ![Green](https://via.placeholder.com/50x15/00ff00/000000?text=+) Green text box represents a **local path to the texture file**. Example: `C:\Models\Obj\pillar\pillarTex.BMP`
+- ![Green](https://via.placeholder.com/50x15/00ff00/000000?text=+) Green text box represents a **local path to the texture file**. The path can contain quotes when copied from Windows context menu - Shift + right-click on a texture file and Copy as path option. Example: `C:\Models\Obj\pillar\pillarTex.BMP`
 
 - ![Cyan](https://via.placeholder.com/50x15/00ffff/000000?text=+) Cyan box lets you select the **grid size** (from available ones) to be used. Default is `16`.
 
