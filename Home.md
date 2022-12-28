@@ -7,4 +7,6 @@ This wiki always aims at the latest version of the 3D Importer mod. If there is 
 ## Contents
 
 * [How to use Little 3D Importer](Little-3D-Importer)
+* [Little 3D Importer](Little-3D-Importer)
 * [List of supported formats](Supported-Formats)
+* [Working with Blender](Working-with-Blender)
