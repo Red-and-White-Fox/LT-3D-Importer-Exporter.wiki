@@ -12,13 +12,13 @@ Right-clicking on this structure will open a GUI with several options.
 
 The GUI boxes are not colored in-game. All boxes have a tooltip in-game when hovering over them. All options are saved after closing the GUI including the input slot.
 
-- ![Red](https://via.placeholder.com/50x15/ff0000/000000.png?text=+) Red text box represents the folder in which the model with all textures will be saved. It can be an absolute path with drive letter at the beginning or a relative path starting in the `.minecraft` directory - if the field stays empty, you can find your exported model in the base folder of your Minecraft instance. The path can contain quotes from Windows' Copy as Path context menu option. Examples: `C:\ExportedModels` or `models` (this will create a folder named `models` in `.minecraft` folder)
+- ![Red](https://dummyimage.com/10x10/f00/fff.png&text=+) Red text box represents the folder in which the model with all textures will be saved. It can be an absolute path with drive letter at the beginning or a relative path starting in the `.minecraft` directory - if the field stays empty, you can find your exported model in the base folder of your Minecraft instance. The path can contain quotes from Windows' Copy as Path context menu option. Examples: `C:\ExportedModels` or `models` (this will create a folder named `models` in `.minecraft` folder)
 
-- ![Green](https://via.placeholder.com/50x15/00ff00/000000.png?text=+) Green text box represents the output name of your model without extension. Input `My Model` will result in two files named `My Model.obj` and `My Model.mtl`. Leaving this empty will create files with no name, just the extension.
+- ![Green](https://dummyimage.com/10x10/0f0/fff.png&text=+) Green text box represents the output name of your model without extension. Input `My Model` will result in two files named `My Model.obj` and `My Model.mtl`. Leaving this empty will create files with no name, just the extension.
 
-- ![Yellow](https://via.placeholder.com/50x15/ffff00/000000.png?text=+) Yellow slot is the input for exporter. A blueprint is needed in this slot to successfully export it.
+- ![Yellow](https://dummyimage.com/10x10/ff0/fff.png) Yellow slot is the input for exporter. A blueprint is needed in this slot to successfully export it.
 
-- ![Blue](https://via.placeholder.com/50x15/0000ff/000000.png?text=+) Blue button will begin the exporting process. It should not take a long time. After the exporting process is finished, a text message will appear in the chat. Exporting **does** take into account all active resource packs and will properly take textures from them just like you see your blueprint placed in the game. **NOTE that this will rewrite all files with same names in the output folder without warning!**
+- ![Blue](https://dummyimage.com/10x10/00f/fff.png&text=+) Blue button will begin the exporting process. It should not take a long time. After the exporting process is finished, a text message will appear in the chat. Exporting **does** take into account all active resource packs and will properly take textures from them just like you see your blueprint placed in the game. **NOTE that this will rewrite all files with same names in the output folder without warning!**
 
 ## Dedicated servers
 
